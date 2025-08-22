@@ -1,0 +1,14 @@
+dict1 = {
+    "Sachin": 100,
+    "Dravid": 80,
+    "Kohli": 90,
+    "Dhoni": 70,
+    "Rohit": 60
+}
+
+print("dict1 => ", dict1)
+print("dict1.get('Sachin')", dict1.get("Sachin"))
+print("dict1.get('Dravid')", dict1.get("Dravid"))
+print("dict1.get('Kohli')", dict1.get("Kohli"))
+print("dict1.get('Dhoni')", dict1.get("Dhoni"))
+print("dict1.get('Rohit')", dict1.get("Rohit"))
